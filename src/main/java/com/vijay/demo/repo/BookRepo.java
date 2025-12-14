@@ -2,6 +2,8 @@ package com.vijay.demo.repo;
 
 import com.vijay.demo.entity.Book;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface BookRepo {
+@Repository
+public interface BookRepo extends JpaRepository<Book, Long> {
 }

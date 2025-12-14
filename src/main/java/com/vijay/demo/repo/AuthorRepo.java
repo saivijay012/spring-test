@@ -2,6 +2,8 @@ package com.vijay.demo.repo;
 
 import com.vijay.demo.entity.Author;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface AuthorRepo {
+@Repository
+public interface AuthorRepo extends JpaRepository<Author, Long> {
 }
